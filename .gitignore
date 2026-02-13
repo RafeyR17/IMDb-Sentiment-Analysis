@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data
+IMDB Dataset.csv
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
